@@ -1,0 +1,3 @@
+import type { Metadata } from "next";import "./globals.css";import { ThemeProvider } from "@/components/theme-provider";
+export const metadata:Metadata={title:"CLASSROOM — Manajemen Kelas",description:"Sistem manajemen kelas sekolah"};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="id" data-theme="light"><body><ThemeProvider>{children}</ThemeProvider></body></html>}

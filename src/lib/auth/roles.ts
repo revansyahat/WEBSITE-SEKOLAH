@@ -1,0 +1,1 @@
+export const ROLES=["admin","wali_kelas","ketua_kelas","wakil_ketua","bendahara","siswa"] as const;export type Role=typeof ROLES[number];export const ROLE_LABEL:Record<Role,string>={admin:"Admin",wali_kelas:"Wali Kelas",ketua_kelas:"Ketua Kelas",wakil_ketua:"Wakil Ketua",bendahara:"Bendahara",siswa:"Siswa"};

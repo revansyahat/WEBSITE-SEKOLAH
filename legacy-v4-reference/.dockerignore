@@ -1,0 +1,12 @@
+/.git
+/.github
+/.env
+/.env.*
+/config/local.php
+/storage/private_uploads/*
+!/storage/private_uploads/.gitkeep
+/classroom_backup.sql
+/*.sql
+/database/*.sql
+/docs
+/README*
